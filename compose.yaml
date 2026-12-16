@@ -1,0 +1,34 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: findly
+      POSTGRES_USER: findly
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Set a random URL-safe DB_PASSWORD in .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U findly -d findly"]
+      interval: 5s
+      timeout: 4s
+      retries: 25
+  web:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8866:8866"
+    environment:
+      DATABASE_URL: postgresql+psycopg://findly:${DB_PASSWORD}@db/findly
+      FINDLY_ENGINE: clip
+      FINDLY_SETUP_KEY: ${FINDLY_SETUP_KEY:?Generate .env first}
+      FINDLY_INVITE: ${FINDLY_INVITE:?Generate .env first}
+      FINDLY_HTTPS: ${FINDLY_HTTPS:-0}
+    volumes:
+      - weights:/home/findly/cache
+volumes:
+  pgdata:
+  weights:

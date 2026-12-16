@@ -1,0 +1,18 @@
+{
+ "places":{"Central Library":[0,0],"Student Centre":[120,85],"Block 34":[-135,80],"Food Court":[232,130],"Sports Complex":[730,-220],"Main Gate":[540,270],"Hostel 3":[-620,-120],"Computer Lab":[-200,60],"Auditorium":[50,-300],"Bus Stop":[580,320],"Other":[0,0]},
+ "classes":{"Watches":"a wristwatch or smartwatch","Bags":"a backpack or a bag","Audio":"a pair of earphones, earbuds or headphones","Wallets":"a leather wallet or purse","Bottles":"a drinking water bottle or a flask","Eyewear":"a pair of glasses or sunglasses","Keys":"house keys on a key ring","Clothing":"a sweatshirt, hoodie or jacket","Books":"a notebook or textbook","Phones":"a smartphone","Electronics":"a laptop, tablet, charger or computer accessory","Cards":"a plastic ID card","Other":"a miscellaneous object"},
+ "aliases":{"watch":"watch watches wristwatch smartwatch smart-watch timepiece","bag":"bag backpack rucksack knapsack schoolbag pack satchel","audio":"earphone earphones buds airpods earbuds earpods tws earbud","headphones":"headphone headphones headset","wallet":"wallet purse billfold","bottle":"bottle flask thermos sipper tumbler","glasses":"glasses specs spectacles eyeglasses eyewear","key":"key keys keyring keychain","hoodie":"hoodie sweatshirt jacket pullover","notebook":"diary notebook notepad journal","phone":"phone smartphone mobile handset cellphone iphone","black":"black dark charcoal jet","green":"green olive sage khaki","blue":"blue navy azure sky","white":"white ivory pearl","red":"red maroon burgundy crimson","purple":"purple lavender violet lilac","brown":"brown tan chestnut","yellow":"yellow mustard gold","id":"id identification identity badge","charger":"charger adapter adaptor"},
+ "samples":[
+ ["Black smartwatch","Watches","Central Library","Square dark dial and black silicone strap. Found near the reading tables."],
+ ["Sage green backpack","Bags","Student Centre","Canvas rucksack with a brown square patch and a front pocket."],
+ ["Wireless earbuds","Audio","Block 34","Two white earbuds in a small charging case, near a lecture hall."],
+ ["Brown leather wallet","Wallets","Food Court","Folded chestnut wallet with worn corners. Left near the steps."],
+ ["Sky blue water bottle","Bottles","Sports Complex","Blue metal flask with a silver screw cap, near the courts."],
+ ["Round spectacles","Eyewear","Central Library","Thin black frames on a book at a reading desk."],
+ ["Keys with red loop","Keys","Food Court","A silver key ring with a bright fabric strap on a cafe table."],
+ ["Burgundy hoodie","Clothing","Computer Lab","Maroon sweatshirt with a front zip, left on a chair."],
+ ["Over-ear headphones","Audio","Hostel 3","Matte black wireless headphones with thick ear cushions."],
+ ["Navy backpack","Bags","Auditorium","Blue school bag with orange zipper pulls and mesh pockets."],
+ ["Yellow notebook","Books","Student Centre","Spiral journal with a black elastic closure and yellow cover."],
+ ["Lavender phone case","Phones","Bus Stop","Smartphone in a light purple cover, near the campus shuttle."]
+ ]}

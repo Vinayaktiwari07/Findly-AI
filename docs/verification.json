@@ -1,0 +1,430 @@
+{
+  "total": 60,
+  "correct": 60,
+  "valid": 12,
+  "false_accepts": 0,
+  "false_rejects": 0,
+  "limitations": "Scripted transitions only. All approvals are simulated. Does not measure human proof assessment or actual ownership.",
+  "decisions": [
+    {
+      "case": 0,
+      "scenario": "before approval",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 0,
+      "scenario": "wrong actor",
+      "expected": false,
+      "actual": false,
+      "status": 403
+    },
+    {
+      "case": 0,
+      "scenario": "incorrect code",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 0,
+      "scenario": "valid pickup",
+      "expected": true,
+      "actual": true,
+      "status": 200
+    },
+    {
+      "case": 0,
+      "scenario": "second use",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 1,
+      "scenario": "before approval",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 1,
+      "scenario": "wrong actor",
+      "expected": false,
+      "actual": false,
+      "status": 403
+    },
+    {
+      "case": 1,
+      "scenario": "incorrect code",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 1,
+      "scenario": "valid pickup",
+      "expected": true,
+      "actual": true,
+      "status": 200
+    },
+    {
+      "case": 1,
+      "scenario": "second use",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 2,
+      "scenario": "before approval",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 2,
+      "scenario": "wrong actor",
+      "expected": false,
+      "actual": false,
+      "status": 403
+    },
+    {
+      "case": 2,
+      "scenario": "incorrect code",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 2,
+      "scenario": "valid pickup",
+      "expected": true,
+      "actual": true,
+      "status": 200
+    },
+    {
+      "case": 2,
+      "scenario": "second use",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 3,
+      "scenario": "before approval",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 3,
+      "scenario": "wrong actor",
+      "expected": false,
+      "actual": false,
+      "status": 403
+    },
+    {
+      "case": 3,
+      "scenario": "incorrect code",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 3,
+      "scenario": "valid pickup",
+      "expected": true,
+      "actual": true,
+      "status": 200
+    },
+    {
+      "case": 3,
+      "scenario": "second use",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 4,
+      "scenario": "before approval",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 4,
+      "scenario": "wrong actor",
+      "expected": false,
+      "actual": false,
+      "status": 403
+    },
+    {
+      "case": 4,
+      "scenario": "incorrect code",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 4,
+      "scenario": "valid pickup",
+      "expected": true,
+      "actual": true,
+      "status": 200
+    },
+    {
+      "case": 4,
+      "scenario": "second use",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 5,
+      "scenario": "before approval",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 5,
+      "scenario": "wrong actor",
+      "expected": false,
+      "actual": false,
+      "status": 403
+    },
+    {
+      "case": 5,
+      "scenario": "incorrect code",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 5,
+      "scenario": "valid pickup",
+      "expected": true,
+      "actual": true,
+      "status": 200
+    },
+    {
+      "case": 5,
+      "scenario": "second use",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 6,
+      "scenario": "before approval",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 6,
+      "scenario": "wrong actor",
+      "expected": false,
+      "actual": false,
+      "status": 403
+    },
+    {
+      "case": 6,
+      "scenario": "incorrect code",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 6,
+      "scenario": "valid pickup",
+      "expected": true,
+      "actual": true,
+      "status": 200
+    },
+    {
+      "case": 6,
+      "scenario": "second use",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 7,
+      "scenario": "before approval",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 7,
+      "scenario": "wrong actor",
+      "expected": false,
+      "actual": false,
+      "status": 403
+    },
+    {
+      "case": 7,
+      "scenario": "incorrect code",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 7,
+      "scenario": "valid pickup",
+      "expected": true,
+      "actual": true,
+      "status": 200
+    },
+    {
+      "case": 7,
+      "scenario": "second use",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 8,
+      "scenario": "before approval",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 8,
+      "scenario": "wrong actor",
+      "expected": false,
+      "actual": false,
+      "status": 403
+    },
+    {
+      "case": 8,
+      "scenario": "incorrect code",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 8,
+      "scenario": "valid pickup",
+      "expected": true,
+      "actual": true,
+      "status": 200
+    },
+    {
+      "case": 8,
+      "scenario": "second use",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 9,
+      "scenario": "before approval",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 9,
+      "scenario": "wrong actor",
+      "expected": false,
+      "actual": false,
+      "status": 403
+    },
+    {
+      "case": 9,
+      "scenario": "incorrect code",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 9,
+      "scenario": "valid pickup",
+      "expected": true,
+      "actual": true,
+      "status": 200
+    },
+    {
+      "case": 9,
+      "scenario": "second use",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 10,
+      "scenario": "before approval",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 10,
+      "scenario": "wrong actor",
+      "expected": false,
+      "actual": false,
+      "status": 403
+    },
+    {
+      "case": 10,
+      "scenario": "incorrect code",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 10,
+      "scenario": "valid pickup",
+      "expected": true,
+      "actual": true,
+      "status": 200
+    },
+    {
+      "case": 10,
+      "scenario": "second use",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 11,
+      "scenario": "before approval",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 11,
+      "scenario": "wrong actor",
+      "expected": false,
+      "actual": false,
+      "status": 403
+    },
+    {
+      "case": 11,
+      "scenario": "incorrect code",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    },
+    {
+      "case": 11,
+      "scenario": "valid pickup",
+      "expected": true,
+      "actual": true,
+      "status": 200
+    },
+    {
+      "case": 11,
+      "scenario": "second use",
+      "expected": false,
+      "actual": false,
+      "status": 409
+    }
+  ]
+}

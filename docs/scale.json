@@ -1,0 +1,12 @@
+{
+  "seed": 422,
+  "gallery": 10000,
+  "dimensions": 512,
+  "queries": 120,
+  "threads": 1,
+  "build_seconds": 2.196,
+  "p50_ms": 0.442,
+  "p95_ms": 0.607,
+  "mean_top10_overlap": 0.6883,
+  "comments": "Synthetic vectors. HNSW requests 150 hits. Timings exclude model loading, image encoding, database, service, serialization and reranking."
+}

@@ -1,0 +1,234 @@
+{
+  "Photo": {
+    "top1": 9,
+    "top3": 12,
+    "mrr": 0.875,
+    "rows": [
+      {
+        "query": "b0",
+        "top": "a0",
+        "rank": 1
+      },
+      {
+        "query": "b1",
+        "top": "c1",
+        "rank": 2
+      },
+      {
+        "query": "b2",
+        "top": "a2",
+        "rank": 1
+      },
+      {
+        "query": "b3",
+        "top": "a3",
+        "rank": 1
+      },
+      {
+        "query": "b4",
+        "top": "a4",
+        "rank": 1
+      },
+      {
+        "query": "b5",
+        "top": "a5",
+        "rank": 1
+      },
+      {
+        "query": "b6",
+        "top": "a6",
+        "rank": 1
+      },
+      {
+        "query": "b7",
+        "top": "a7",
+        "rank": 1
+      },
+      {
+        "query": "b8",
+        "top": "a8",
+        "rank": 1
+      },
+      {
+        "query": "b9",
+        "top": "a9",
+        "rank": 1
+      },
+      {
+        "query": "b10",
+        "top": "c10",
+        "rank": 2
+      },
+      {
+        "query": "b11",
+        "top": "c11",
+        "rank": 2
+      }
+    ]
+  },
+  "Text": {
+    "top1": 2,
+    "top3": 12,
+    "mrr": 0.542,
+    "rows": [
+      {
+        "query": "b0",
+        "top": "c8",
+        "rank": 3
+      },
+      {
+        "query": "b1",
+        "top": "a1",
+        "rank": 1
+      },
+      {
+        "query": "b2",
+        "top": "c2",
+        "rank": 3
+      },
+      {
+        "query": "b3",
+        "top": "c3",
+        "rank": 2
+      },
+      {
+        "query": "b4",
+        "top": "c4",
+        "rank": 2
+      },
+      {
+        "query": "b5",
+        "top": "c5",
+        "rank": 3
+      },
+      {
+        "query": "b6",
+        "top": "c6",
+        "rank": 2
+      },
+      {
+        "query": "b7",
+        "top": "c7",
+        "rank": 2
+      },
+      {
+        "query": "b8",
+        "top": "c8",
+        "rank": 2
+      },
+      {
+        "query": "b9",
+        "top": "a9",
+        "rank": 1
+      },
+      {
+        "query": "b10",
+        "top": "c10",
+        "rank": 2
+      },
+      {
+        "query": "b11",
+        "top": "c11",
+        "rank": 2
+      }
+    ]
+  },
+  "Fused": {
+    "top1": 8,
+    "top3": 12,
+    "mrr": 0.833,
+    "rows": [
+      {
+        "query": "b0",
+        "top": "a0",
+        "rank": 1
+      },
+      {
+        "query": "b1",
+        "top": "a1",
+        "rank": 1
+      },
+      {
+        "query": "b2",
+        "top": "a2",
+        "rank": 1
+      },
+      {
+        "query": "b3",
+        "top": "a3",
+        "rank": 1
+      },
+      {
+        "query": "b4",
+        "top": "a4",
+        "rank": 1
+      },
+      {
+        "query": "b5",
+        "top": "c5",
+        "rank": 2
+      },
+      {
+        "query": "b6",
+        "top": "c6",
+        "rank": 2
+      },
+      {
+        "query": "b7",
+        "top": "a7",
+        "rank": 1
+      },
+      {
+        "query": "b8",
+        "top": "a8",
+        "rank": 1
+      },
+      {
+        "query": "b9",
+        "top": "a9",
+        "rank": 1
+      },
+      {
+        "query": "b10",
+        "top": "c10",
+        "rank": 2
+      },
+      {
+        "query": "b11",
+        "top": "c11",
+        "rank": 2
+      }
+    ]
+  },
+  "category_hits": 24,
+  "category_predictions": [
+    "Watches",
+    "Bags",
+    "Audio",
+    "Wallets",
+    "Bottles",
+    "Eyewear",
+    "Keys",
+    "Clothing",
+    "Audio",
+    "Bags",
+    "Books",
+    "Phones",
+    "Watches",
+    "Bags",
+    "Audio",
+    "Wallets",
+    "Bottles",
+    "Eyewear",
+    "Keys",
+    "Clothing",
+    "Audio",
+    "Bags",
+    "Books",
+    "Phones"
+  ],
+  "query_count": 12,
+  "gallery_count": 24,
+  "engine": "clip",
+  "note": "Two synthetic views per object. The gallery contains 12 paired views and 12 similar distractors with the same place, time and category as the corresponding gallery target. Ground truth is the same position in both sheets. Ties use SHA-256 of the gallery ID independently of scores in other modes."
+}

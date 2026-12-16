@@ -1,0 +1,31 @@
+FINDLY AI   |   CSEAIML2026-P1
+
+Pehle demo dekho
+Findly-Offline.html ko Chrome ya Edge mein kholo. Koi login nahi chahiye.
+Search bar ka camera icon dabao, phir Try sample smartwatch.
+Black smartwatch kholo, Claim this item par click karo.
+Private proof mein likho "There is a tiny star under the lower strap."
+Desk view se check karke approve karo. Student view > Claims mein code milega.
+Desk view se Verify pickup code select karke usi code ko enter karo.
+Sirf fictional details use karo. Demo isi browser mein save hota hai.
+
+D drive mein save karo
+1. ZIP par right-click > Extract All. Extracted FindlyAI folder kholo.
+2. Install-on-D.cmd double-click karo. D:\FindlyAI banega.
+3. Python 3.12 x64 aur packages install hone do. Internet chahiye.
+4. Light version band karne ke liye terminal mein Ctrl+C dabao.
+5. Full AI ke liye D:\FindlyAI\Start-AI.cmd chalao.
+   Pehli baar model aur packages download honge. Kai GB space free rakho.
+6. Server mein pehla account desk admin hota hai. Doosra student account
+   kisi alag browser profile mein banao. Light aur AI ke data alag hain.
+   Sample campus demo ka data bhi alag hai.
+
+GitHub par upload karo
+Start.cmd ek baar chalne ke baad, project files edit karne se pehle
+D:\FindlyAI\Push-to-GitHub.cmd chalao. GitHub par Vinayaktiwari07 se
+sign in karo. Default Findly-AI naam ke liye Enter dabao. Destination
+check karke YES likho. Script nayi private repository banayegi.
+Password ya token kisi ko mat bhejo. Existing repository overwrite nahi hogi.
+
+README.md mein setup aur deployment hai. docs folder mein project ka
+master prompt, evaluation report, demo script aur viva questions hain.
